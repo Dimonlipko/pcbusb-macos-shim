@@ -1,0 +1,5 @@
+PCBUSB
+*.dylib
+*.tar.gz
+*.o
+.DS_Store
